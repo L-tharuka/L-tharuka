@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Tharuka 👋
 
-<!--
-**L-tharuka/L-tharuka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI undergraduate at University of Moratuwa  
+Interested in Game Development, AI, and ML Engineering**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️Tech Stack
+- Python, C/C++, JavaScript
+
+---
+
+##📚 What I'm Working On
+- Building AI and game related projects
+- Learning more about machine learning and game development
+
+---
+
+##🤝Let's Connect
+- LinkedIn: www.linkedin.com/in/l-tharuka
+- Instagram: https://www.instagram.com/l_tharuka05/
+- Email: ltharukaliyanage04@gmail.com
