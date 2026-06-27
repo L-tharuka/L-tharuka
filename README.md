@@ -6,7 +6,7 @@ Interested in Game Development, AI, and ML Engineering**
 ---
 
 ## 🛠️Tech Stack
-- Python, C/C++, JavaScript
+- Python, C/C++, Java, JavaScript
 
 ---
 
